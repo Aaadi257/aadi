@@ -1,0 +1,4 @@
+import cv2 as cv
+img = cv.imread("1.png")
+cv.imshow('UAV',img)
+cv.waitKey(0)
